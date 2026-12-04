@@ -14,7 +14,7 @@ Produce defensible proposals for missing `skos:definition` values on `skos:Conce
 
 Identify the input vocabulary, affected concept IRIs, target language, and applicable VocPub specification and validator versions. Use supplied validation results where available; inspect their focus node, result path, source shape and constraint component rather than relying on message text. For a missing definition, confirm that the concept actually has no definition in the supplied graph. A missing requested translation is an enrichment request, not necessarily a VocPub violation.
 
-The [current requirement 2.3.01](https://agldwg.github.io/vocpub-profile/specification.html#2.3.01) requires at least one textual definition and permits only one per language. It also constrains preferred labels; this Skill addresses definitions. Verify the chosen release and validator rather than assuming every release or variant is identical. Report a specification/validator discrepancy instead of silently changing the rule. Multiple, nontextual or otherwise invalid existing definitions need separate diagnosis; do not overwrite them as if they were absent.
+The [current requirement 2.3.01](https://linked.data.gov.au/def/vocpub/spec.html#2.3.01) requires at least one textual definition and permits only one per language. It also constrains preferred labels; this Skill addresses definitions. Verify the chosen release and validator rather than assuming every release or variant is identical. Report a specification/validator discrepancy instead of silently changing the rule. Multiple, nontextual or otherwise invalid existing definitions need separate diagnosis; do not overwrite them as if they were absent.
 
 ## Gather and assess evidence
 
