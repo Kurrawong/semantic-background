@@ -1,5 +1,4 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix geo: <http://www.opengis.net/ont/geosparql#> .
@@ -7,6 +6,7 @@
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix ssn: <http://www.w3.org/ns/ssn/> .
@@ -17,14 +17,14 @@
 
 sosa:tern
   a owl:Ontology ;
-  dcterms:created "2026-07-08"^^xsd:date ;
-  dcterms:modified "2026-07-09"^^xsd:date ;
-  dcterms:creator <https://kurrawong.ai> ;
-  dcterms:contributor [
-      a foaf:Agent ;
-      foaf:name "W3C/OGC Spatiotemporal Data on the Web Working Group"@en ;
+  schema:dateCreated "2026-07-08"^^xsd:date ;
+  schema:dateModified "2026-12-14"^^xsd:date ;
+  schema:creator <https://kurrawong.ai> ;
+  schema:contributor [
+      a schema:Organization ;
+      schema:name "W3C/OGC Spatiotemporal Data on the Web Working Group"@en ;
     ] ;
-  dcterms:description """
+  schema:description """
   Alignment notes and candidate axioms between the TERN ontology and SOSA/SSN.
 
   TERN provides implementation evidence for ecological observation, sampling,
@@ -32,11 +32,11 @@ sosa:tern
   SOSA/SSN, some are regional or domain profile vocabulary, and some suggest
   modelling patterns that may be useful for SOSA/SSN guidance.
   """@en ;
-  dcterms:license <http://www.opengeospatial.org/ogc/Software> ;
-  dcterms:license <http://www.w3.org/Consortium/Legal/2015/copyright-software-and-document> ;
-  dcterms:rights "Copyright 2026 W3C/OGC." ;
+  schema:license <http://www.opengeospatial.org/ogc/Software> ;
+  schema:license <http://www.w3.org/Consortium/Legal/2015/copyright-software-and-document> ;
+  schema:copyrightNotice "Copyright 2026 W3C/OGC." ;
   rdfs:comment "Exploratory alignment of TERN with SOSA/SSN. Not yet endorsed by TERN, W3C, or OGC."@en ;
-  rdfs:label "Alignment of SOSA/SSN with TERN"@en ;
+  schema:name "Alignment of SOSA/SSN with TERN"@en ;
   owl:imports sosa: ;
   owl:imports ssn: ;
   owl:imports ssn-system: ;
@@ -312,43 +312,43 @@ tern:Parameter
 .
 
 tern:featureType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:instrumentType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:interventionType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:observationType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:platformType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:sampleSubType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:sampleType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:samplingType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:systemType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:valueType
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 tern:unit
@@ -396,7 +396,7 @@ tern:locationProcedure
 .
 
 tern:stratum
-  rdfs:subPropertyOf dcterms:type ;
+  rdfs:subPropertyOf schema:additionalType ;
 .
 
 ## Terms left as profile or domain vocabulary
