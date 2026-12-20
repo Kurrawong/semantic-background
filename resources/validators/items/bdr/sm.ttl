@@ -1,4 +1,4 @@
-PREFIX : <https://linked.data.gov.au/def/bdr-spr/sm/validator/>
+PREFIX : <https://linked.data.gov.au/def/bdr-pr/sm/validator/>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX prof: <http://www.w3.org/ns/dx/prof/>
 PREFIX schema: <https://schema.org/>
@@ -11,15 +11,19 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 sg:
     a sh:ShapesGraph ;
-    owl:versionIRI :2.0 ;
-    owl:versionInfo "1.0 First version" ;
+    owl:versionIRI :2.1 ;
+    owl:versionInfo """2.1 Minor IRI fixes
+
+2.0 Major IRI fixes
+
+1.0 First version""" ;
     schema:creator <https://linked.data.gov.au/org/dcceew> ;
     schema:dateCreated "2025-02-15"^^xsd:date ;
-    schema:dateModified "2026-08-18"^^xsd:date ;
+    schema:dateModified "2026-12-20"^^xsd:date ;
     schema:definition "SHACL validator for the BDR Submission Manifest Model"@en ;
     schema:name "BDR Submission Manifest Model Validator"@en ;
     schema:publisher <https://linked.data.gov.au/org/dcceew> ;
-    schema:version "2.0" ;
+    schema:version "2.1" ;
 .
 
 :shape-01
