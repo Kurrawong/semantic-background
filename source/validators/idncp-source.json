@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/idn-au/idn-catalogue-profile",
+  "ref": "main",
+  "commit": "3b3f78c84dc858a10324046b561a5f91a85c4a5d",
+  "commit_url": "https://github.com/idn-au/idn-catalogue-profile/commit/3b3f78c84dc858a10324046b561a5f91a85c4a5d",
+  "upstream_path": "resources/validator.ttl",
+  "source_url": "https://raw.githubusercontent.com/idn-au/idn-catalogue-profile/3b3f78c84dc858a10324046b561a5f91a85c4a5d/resources/validator.ttl",
+  "sha256": "56d5146c8456c836e882d0feb44defc713aac689b10d1e3e5ae28f4eec123d32",
+  "retrieved_on": "2026-12-16",
+  "local_path": "resources/validators/items/idncp.ttl",
+  "transformations": []
+}
