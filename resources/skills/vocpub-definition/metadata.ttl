@@ -2,24 +2,27 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix prof: <http://www.w3.org/ns/dx/prof/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix role: <http://www.w3.org/ns/dx/prof/role/> .
 @prefix schema: <https://schema.org/> .
 @prefix skill: <https://linked.data.gov.au/def/vocpub/skill/> .
+@prefix skillpub: <https://example.org/skillpub/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 # Proposed publication IRIs; registration and resolution are not asserted.
-# Add creator/maintainer attribution and a licence before releasing this package.
+# Review maintainer attribution, publisher and licence before public release.
 # HowTo is a subclass of CreativeWork; Plan supports provenance of later runs.
 skill:definition
-    a schema:HowTo, prov:Plan ;
+    a schema:HowTo, prov:Plan , skillpub:Skill ;
     schema:name "VocPub Definition Skill"@en ;
     schema:description "Investigate missing SKOS concept definitions and propose evidence-backed definitions with provenance for VocPub requirement 2.3.01."@en ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:version "0.1.0-draft" ;
     schema:creativeWorkStatus "Draft" ;
     schema:dateCreated "2026-10-19"^^xsd:date ;
-    schema:dateModified "2026-12-04"^^xsd:date ;
+    schema:dateModified "2026-12-27"^^xsd:date ;
+    schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:publisher <https://linked.data.gov.au/org/agldwg> ;
     schema:codeRepository "https://github.com/Kurrawong/semantic-background/"^^xsd:anyURI ;
     schema:inLanguage "en" ;
@@ -40,11 +43,20 @@ skill:definition
           schema:name "Produce proposals"@en ;
           schema:text "Return candidate definitions with evidence and uncertainty, or an insufficient-evidence outcome; validate authorised edits."@en ] .
 
+<https://orcid.org/0000-0001-5640-3202>
+    a schema:Person ;
+    schema:name "Les Kneebone" .
+
+<https://linked.data.gov.au/org/agldwg>
+    a schema:Organization ;
+    schema:name "Australian Government Linked Data Working Group" .
+
 <SKILL.md>
     a schema:MediaObject ;
-    schema:encodingFormat "text/markdown" ;
+    rdfs:seeAlso <https://github.com/Kurrawong/semantic-background/blob/573c21e7acd32eda88e9a30e259eac1c915aef21/resources/skills/vocpub-definition/SKILL.md> ;
+    schema:encodingFormat <https://www.iana.org/assignments/media-types/text/markdown> ;
     schema:about skill:definition ;
-    dcterms:conformsTo <https://agentskills.io/specification> .
+    dcterms:conformsTo <https://example.org/skillpub/spec> .
 
 # A proposed descriptor for use if the profile publisher adopts this resource.
 # The profile-to-descriptor triple is deliberately left as an example comment:
