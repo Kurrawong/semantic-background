@@ -17,9 +17,11 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     rdfs:comment "A standalone SHACL extension for reviewing Local Contexts usage in catalogued records. The import records its relationship to the general IDN Catalogue Profile validator; processors may still need both shape graphs supplied explicitly when combined validation is wanted."@en ;
     schema:codeRepository "https://github.com/idn-au/idn-catalogue-profile/"^^xsd:anyURI ;
     schema:dateCreated "2026-10-06"^^xsd:date ;
+    schema:dateCModified "2026-12-20"^^xsd:date ;
     schema:description "Advisory SHACL validation for the preferred direct and optional qualified Local Contexts patterns used by the IDN Catalogue Profile."@en ;
     schema:name "IDN Catalogue Profile Local Contexts Validator"@en ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
+    skos:historyNote "2026-12: Added dateModified to allow for versioning-sensitive use" ;
 .
 
 :Prefixes
